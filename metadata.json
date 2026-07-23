@@ -1,0 +1,8 @@
+{
+  "name": "BOUJDAA AI TRADE PRO",
+  "description": "Enterprise AI Trading Intelligence Suite for Professional Forex, Crypto & OTC Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
